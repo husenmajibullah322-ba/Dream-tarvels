@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up · DreamTravel Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <a href="index.html" class="auth-back">&larr; Back to home</a>
+
+    <div class="boarding-pass">
+      <div class="pass-main">
+        <div class="pass-eyebrow">Join us</div>
+        <h2>Create your account</h2>
+        <p class="pass-sub">Book faster and track your trips in one place.</p>
+
+        <form id="registerForm">
+          <label for="regName">Full name</label>
+          <input type="text" id="regName" placeholder="Your name" required>
+
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" placeholder="you@example.com" required>
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword" placeholder="At least 6 characters" required minlength="6">
+
+          <label for="regConfirm">Confirm password</label>
+          <input type="password" id="regConfirm" placeholder="Re-enter password" required minlength="6">
+
+          <div class="form-msg" id="registerMsg"></div>
+          <button type="submit" class="btn btn-block">Sign Up</button>
+        </form>
+        <div class="auth-switch">
+          Already have an account? <a href="login.html">Log in</a>
+        </div>
+      </div>
+      <div class="pass-stub">
+        <div class="perforation"></div>
+        <div>
+          <div class="stub-label">Passenger</div>
+          <div class="stub-value">New</div>
+          <div class="stub-label">Gate</div>
+          <div class="stub-value">Sign Up</div>
+        </div>
+        <div class="stub-code">DT · 2025</div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
