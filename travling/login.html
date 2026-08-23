@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In · DreamTravel Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <a href="index.html" class="auth-back">&larr; Back to home</a>
+
+    <div class="boarding-pass">
+      <div class="pass-main">
+        <div class="pass-eyebrow">Welcome back</div>
+        <h2>Log in to DreamTravel</h2>
+        <p class="pass-sub">Access your bookings and saved trips.</p>
+
+        <form id="loginForm">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" placeholder="you@example.com" required>
+
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Your password" required>
+
+          <div class="form-msg" id="loginMsg"></div>
+          <button type="submit" class="btn btn-block">Log In</button>
+        </form>
+
+        <div class="auth-switch">
+          New here? <a href="register.html">Create an account</a>
+        </div>
+      </div>
+
+      <div class="pass-stub">
+        <div class="perforation"></div>
+        <div>
+          <div class="stub-label">Passenger</div>
+          <div class="stub-value">Guest</div>
+          <div class="stub-label">Gate</div>
+          <div class="stub-value">Sign In</div>
+        </div>
+        <div class="stub-code">DT · 2025</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

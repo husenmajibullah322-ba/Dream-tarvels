@@ -1,0 +1,158 @@
+.html
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamTravel Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">DreamTravel</div>
+
+      <button class="menu-toggle" id="menuToggle" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+        <li id="authLinks">
+          <a href="login.html" class="nav-btn outline">Log In</a>
+          <a href="register.html" class="nav-btn filled">Sign Up</a>
+        </li>
+
+        <li class="nav-user" id="navUser">
+          <span>Hi, <strong id="navUserName"></strong></span>
+          <span class="logout-link" id="logoutLink">Logout</span>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Explore the World,<br>One Dream at a Time</h2>
+        <p>Discover beautiful destinations and create unforgettable memories.</p>
+        <a href="#packages" class="btn">Explore Packages</a>
+      </div>
+    </section>
+
+    <section class="section" id="destinations">
+      <h2 class="section-title">Popular Destinations</h2>
+      <p class="section-sub">Discover places worth remembering.</p>
+
+      <div class="destinations-container">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80" alt="Taj Mahal">
+          <h3>Agra, India</h3>
+          <p>Experience the beauty and history of the iconic Taj Mahal.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Paris">
+          <h3>Paris, France</h3>
+          <p>Enjoy romantic streets, famous landmarks and unforgettable views.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=800&q=80" alt="Bali">
+          <h3>Bali, Indonesia</h3>
+          <p>Relax on beautiful beaches and explore tropical island life.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-light" id="packages">
+      <h2 class="section-title">Travel Packages</h2>
+      <p class="section-sub">Choose a package and start planning your next journey.</p>
+
+      <div class="packages-container">
+        <div class="package-card">
+          <h3>Weekend Escape</h3>
+          <p>Perfect for a short and refreshing trip.</p>
+          <h4>₹9,999</h4>
+          <button class="btn btn-block" type="button" data-package="Weekend Escape" data-price="₹9,999">Book Now</button>
+        </div>
+
+        <div class="package-card">
+          <h3>Family Holiday</h3>
+          <p>A comfortable package for family adventures.</p>
+          <h4>₹19,999</h4>
+          <button class="btn btn-block" type="button" data-package="Family Holiday" data-price="₹19,999">Book Now</button>
+        </div>
+
+        <div class="package-card">
+          <h3>International Tour</h3>
+          <p>Explore international destinations with ease.</p>
+          <h4>₹39,999</h4>
+          <button class="btn btn-block" type="button" data-package="International Tour" data-price="₹39,999">Book Now</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2 class="section-title">About DreamTravel</h2>
+      <p class="section-sub">Travel made simple and memorable.</p>
+      <p class="about-text">
+        DreamTravel helps you discover exciting destinations, compare travel
+        packages and plan memorable journeys. Our goal is to make travel
+        planning simple, comfortable and enjoyable.
+      </p>
+    </section>
+
+    <section class="section bg-light" id="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-sub">📍 Address: Lucknow, Uttar Pradesh, India
+📞 Phone: +91 98765 43210
+📧 Email: info@dreamtravel.com
+🕐 Office Hours: Monday  Saturday, 9:00 AM  6:00 PM
+🌐 Website: DreamTravel Agency</p>
+
+      <form id="contact-form">
+        <label for="contactName">Name</label>
+        <input type="text" id="contactName" placeholder="Your name" required>
+
+        <label for="contactEmail">Email</label>
+        <input type="email" id="contactEmail" placeholder="you@example.com" required>
+
+        <label for="contactMessage">Message</label>
+        <textarea id="contactMessage" rows="5" placeholder="Your message" required></textarea>
+
+        <div class="form-msg" id="contactMsg"></div>
+        <button type="submit" class="btn btn-block">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" type="button">&times;</button>
+      <div class="modal-icon">✓</div>
+      <h3 id="modalTitle">Booking Requested!</h3>
+      <p id="modalText"></p>
+      <button class="btn" id="modalOkBtn" type="button">Okay</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 DreamTravel Agency. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
